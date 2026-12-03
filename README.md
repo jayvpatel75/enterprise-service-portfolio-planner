@@ -42,4 +42,3 @@ RICE reach is affected users per illustrative quarter; impact is 0..3, confidenc
 Read-only tenant imports, persistent approval history, identity integration, historical trend storage, and accessibility audits are not implemented. This is a local decision-support prototype, not a production service or proof of professional platform administration.
 
 License: MIT. See `LICENSE`.
-

@@ -1,0 +1,179 @@
+{
+  "disclaimer": "SYNTHETIC DEMO. Modeled exposure is not realizable savings. No live tenant connection.",
+  "services": [
+    {
+      "id": "collab",
+      "name": "Microsoft 365 collaboration scenario",
+      "adoption_pct": 60.0,
+      "utilization_pct": 75.0,
+      "annual_modeled_cost": 108000.0,
+      "inactive_assigned": 200,
+      "annual_inactive_license_exposure": 24000.0,
+      "satisfaction": 4.1,
+      "survey_responses": 120
+    },
+    {
+      "id": "workspace",
+      "name": "Google Workspace scenario",
+      "adoption_pct": 50.0,
+      "utilization_pct": 66.67,
+      "annual_modeled_cost": 51200.0,
+      "inactive_assigned": 150,
+      "annual_inactive_license_exposure": 14400.0,
+      "satisfaction": 3.9,
+      "survey_responses": 70
+    },
+    {
+      "id": "ai",
+      "name": "AI productivity pilot scenario",
+      "adoption_pct": 22.5,
+      "utilization_pct": 45.0,
+      "annual_modeled_cost": 30000.0,
+      "inactive_assigned": 55,
+      "annual_inactive_license_exposure": 13200.0,
+      "satisfaction": 3.8,
+      "survey_responses": 25
+    },
+    {
+      "id": "voice",
+      "name": "Voice and CCaaS scenario",
+      "adoption_pct": 72.0,
+      "utilization_pct": 81.82,
+      "annual_modeled_cost": 75000.0,
+      "inactive_assigned": 40,
+      "annual_inactive_license_exposure": 12000.0,
+      "satisfaction": 4.0,
+      "survey_responses": 40
+    },
+    {
+      "id": "web",
+      "name": "Web application platform scenario",
+      "adoption_pct": 66.67,
+      "utilization_pct": 80.0,
+      "annual_modeled_cost": 16000.0,
+      "inactive_assigned": 20,
+      "annual_inactive_license_exposure": 1200.0,
+      "satisfaction": 4.2,
+      "survey_responses": 30
+    },
+    {
+      "id": "db",
+      "name": "Database services scenario",
+      "adoption_pct": 60.0,
+      "utilization_pct": 80.0,
+      "annual_modeled_cost": 28500.0,
+      "inactive_assigned": 15,
+      "annual_inactive_license_exposure": 2700.0,
+      "satisfaction": 4.0,
+      "survey_responses": 20
+    }
+  ],
+  "backlog": [
+    {
+      "id": "B01",
+      "service_id": "collab",
+      "title": "Collaboration onboarding and service catalog",
+      "reach": 600,
+      "impact": 2,
+      "confidence": 0.8,
+      "effort": 4,
+      "security": "approved",
+      "privacy": "approved",
+      "procurement": "approved",
+      "service_owner": "approved",
+      "rice_score": 240.0,
+      "decision": "eligible_for_planning",
+      "blockers": []
+    },
+    {
+      "id": "B02",
+      "service_id": "ai",
+      "title": "AI productivity limited pilot",
+      "reach": 200,
+      "impact": 3,
+      "confidence": 0.5,
+      "effort": 2,
+      "security": "pending",
+      "privacy": "pending",
+      "procurement": "pending",
+      "service_owner": "approved",
+      "rice_score": 150.0,
+      "decision": "review_required",
+      "blockers": [
+        "security",
+        "privacy",
+        "procurement"
+      ]
+    },
+    {
+      "id": "B03",
+      "service_id": "voice",
+      "title": "Contact center customer discovery",
+      "reach": 180,
+      "impact": 2,
+      "confidence": 0.7,
+      "effort": 3,
+      "security": "approved",
+      "privacy": "approved",
+      "procurement": "pending",
+      "service_owner": "approved",
+      "rice_score": 84.0,
+      "decision": "review_required",
+      "blockers": [
+        "procurement"
+      ]
+    },
+    {
+      "id": "B04",
+      "service_id": "workspace",
+      "title": "Inactive entitlement review",
+      "reach": 150,
+      "impact": 1,
+      "confidence": 0.9,
+      "effort": 2,
+      "security": "approved",
+      "privacy": "approved",
+      "procurement": "approved",
+      "service_owner": "approved",
+      "rice_score": 67.5,
+      "decision": "eligible_for_planning",
+      "blockers": []
+    },
+    {
+      "id": "B05",
+      "service_id": "web",
+      "title": "Standard deployment onboarding",
+      "reach": 80,
+      "impact": 2,
+      "confidence": 0.7,
+      "effort": 3,
+      "security": "approved",
+      "privacy": "approved",
+      "procurement": "approved",
+      "service_owner": "pending",
+      "rice_score": 37.33,
+      "decision": "review_required",
+      "blockers": [
+        "service_owner"
+      ]
+    },
+    {
+      "id": "B06",
+      "service_id": "db",
+      "title": "Database retirement assessment",
+      "reach": 60,
+      "impact": 1,
+      "confidence": 0.6,
+      "effort": 2,
+      "security": "approved",
+      "privacy": "pending",
+      "procurement": "approved",
+      "service_owner": "approved",
+      "rice_score": 18.0,
+      "decision": "review_required",
+      "blockers": [
+        "privacy"
+      ]
+    }
+  ]
+}

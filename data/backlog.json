@@ -1,0 +1,8 @@
+[
+  {"id":"B01","service_id":"collab","title":"Collaboration onboarding and service catalog","reach":600,"impact":2,"confidence":0.8,"effort":4,"security":"approved","privacy":"approved","procurement":"approved","service_owner":"approved"},
+  {"id":"B02","service_id":"ai","title":"AI productivity limited pilot","reach":200,"impact":3,"confidence":0.5,"effort":2,"security":"pending","privacy":"pending","procurement":"pending","service_owner":"approved"},
+  {"id":"B03","service_id":"voice","title":"Contact center customer discovery","reach":180,"impact":2,"confidence":0.7,"effort":3,"security":"approved","privacy":"approved","procurement":"pending","service_owner":"approved"},
+  {"id":"B04","service_id":"workspace","title":"Inactive entitlement review","reach":150,"impact":1,"confidence":0.9,"effort":2,"security":"approved","privacy":"approved","procurement":"approved","service_owner":"approved"},
+  {"id":"B05","service_id":"web","title":"Standard deployment onboarding","reach":80,"impact":2,"confidence":0.7,"effort":3,"security":"approved","privacy":"approved","procurement":"approved","service_owner":"pending"},
+  {"id":"B06","service_id":"db","title":"Database retirement assessment","reach":60,"impact":1,"confidence":0.6,"effort":2,"security":"approved","privacy":"pending","procurement":"approved","service_owner":"approved"}
+]
